@@ -68,7 +68,16 @@ python3의 경우 `pip`로 python2의 경우 `pip3`로 설치해줘야한다.
 이 후에 django-admin.py 파일을 이용해서 프로젝트를 생성한다.
 > django-admin.py stratproject "프로젝트 이름"
 
+
+이 후에 django-admin.py 파일을 이용해서 앱을 생성한다.
+> django-admin.py startmyapp "앱 이름"
+
+그러면 프로젝트 폴더 하위에 앱 이름으로 된 폴더가 하나 더 생성된다.
+
+이제 초기환경을 세팅하고 DB만 적용하면 "Hello, World!"에 다가갈 수 있다.
+
+
 ## 3. Bootstrap
 
 ## 4. Juqery & Ajax
-
+아직 경험이 많지 않은 허접한 우리에게는 필요한 라이브러리만 쏙쏙 빼온다거나, 어떤 버전이 블로그 특성상 유리하거나 효율적인지 알지 못한다. 그래서 CDN으로 최신 버전을 불러온다.
